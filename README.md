@@ -1,0 +1,2 @@
+# E-Commerce-Recommendation-System-using-Data-Analytics
+This project is a data-driven E-Commerce Recommendation System that analyzes customer transaction data to suggest related products.  The system identifies product relationships based on customer co-purchase patterns and generates recommendations using rule-based logic. It also provides interactive visualizations such as bar charts, heatmaps,.
